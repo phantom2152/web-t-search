@@ -39,7 +39,7 @@ export function YtsScreen({ tabs }: { tabs: ReactNode }) {
   let body: ReactNode;
   if (state.kind === "idle") body = <Notice kind="info">type a movie title and press enter</Notice>;
   else if (state.kind === "loading")
-    body = <Notice kind="info">searching yts… covers are fetched through the server, so this can take a few seconds</Notice>;
+    body = <Notice kind="info">searching yts...</Notice>;
   else if (state.kind === "error") body = <Notice kind="error">{state.message}</Notice>;
   else if (movies.length === 0) body = <Notice kind="info">no results for "{searched}"</Notice>;
   else

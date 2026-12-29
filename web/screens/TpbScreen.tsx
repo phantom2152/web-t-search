@@ -79,10 +79,6 @@ export function TpbScreen({ tabs }: { tabs: ReactNode }) {
       </div>
 
       {body}
-
-      {state.kind === "ok" && state.data.length > 0 && (
-        <p className="text-xs text-muted">tpb returns everything in one response, so there is no pagination.</p>
-      )}
     </>
   );
 }
